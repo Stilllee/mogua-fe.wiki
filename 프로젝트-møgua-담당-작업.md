@@ -1,26 +1,6 @@
 # møgua
 ![image](https://github.com/user-attachments/assets/2b5baf68-b3e3-47f7-a321-466bd26e8274)
 
-## 목차
-1. [møgua station](#møgua-station)
-2. [시작 가이드](#시작-가이드)
-   - [Requirements](#requirements)
-   - [Installation](#installation)
-3. [Stacks](#stacks)
-   - [Environment](#environment)
-   - [Config](#config)
-   - [Development](#development)
-   - [Communication](#communication)
-4. [담당 작업](#담당-작업)
-   - [유저 페이지](#유저-페이지)
-   - [유저 프로필 수정 페이지](#유저-프로필-수정-페이지)
-   - [리뷰 작성/수정](#리뷰-작성수정)
-   - [리뷰 삭제](#리뷰-삭제)
-5. [신경쓴 기능](#신경쓴-기능)
-   - [반응형 스켈레톤 UI를 활용한 로딩 상태 처리](#반응형-스켈레톤-ui를-활용한-로딩-상태-처리)
-
-<br />
-
 ## møgua station
 
 > 개발기간: 25.01.03 - 25.02.12
